@@ -1,0 +1,5 @@
+sceneSetups:
+- path: Assets/Scenes/NivelScreen.unity
+  isLoaded: 1
+  isActive: 1
+  isSubScene: 0
